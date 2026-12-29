@@ -1,0 +1,41 @@
+{
+  "name": "welder-threads-autoposting",
+  "version": "1.0.0",
+  "description": "Post text, photos, videos and polls to your Threads from Claude, now or on a schedule, and see which posts got a response.",
+  "author": {
+    "name": "Endless River",
+    "email": "hello@weldergtm.com",
+    "url": "https://weldergtm.com"
+  },
+  "homepage": "https://weldergtm.com",
+  "repository": "https://github.com/Endless-River-Labs/welder-threads-autoposting",
+  "license": "MIT",
+  "keywords": [
+    "threads",
+    "threads-autoposting",
+    "threads-auto-post",
+    "post-to-threads",
+    "threads-scheduler",
+    "schedule-threads-posts",
+    "threads-app",
+    "threads-poll",
+    "threads-analytics",
+    "meta-threads",
+    "text-posts",
+    "microblogging",
+    "personal-brand",
+    "founder-content",
+    "ghostwriting",
+    "content-creator",
+    "social-media-autoposting",
+    "social-media-scheduling",
+    "content-calendar",
+    "welder"
+  ],
+  "displayName": "Welder: Threads Autoposting",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://weldergtm.com/privacy",
+  "supportUrl": "https://weldergtm.com/support",
+  "documentationUrl": "https://weldergtm.com/docs",
+  "termsOfServiceUrl": "https://weldergtm.com/terms"
+}
